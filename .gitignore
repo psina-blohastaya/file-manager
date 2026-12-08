@@ -1,0 +1,5 @@
+build/
+out/
+*.class
+*.jar
+test_out_windows.txt
