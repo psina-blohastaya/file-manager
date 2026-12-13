@@ -1,0 +1,11 @@
+Windows 10.0.26300.0; JDK: javac 16.0.2
+FileManager.java SHA-256: 47DC6E16B64076E14CC44DD409E77BC8385CEE8B59DD40014DFE9F4133113105
+FileOps.java SHA-256: 0C557F2A5E4B7118DEBC82D2AE5C61DDA7A918FC906D3D2CFE7C4FECC761EE1D
+2026-12-13T00:21:34,463 INFO  Приложение запущено
+2026-12-13T00:21:34,509 INFO  Каталог прочитан
+2026-12-13T00:21:34,882 WARN  Операция завершилась ошибкой: AccessDeniedException
+DENIED: AccessDeniedException | «Нет прав доступа» | окно открыто, кнопки доступны, копии нет
+2026-12-13T00:21:35,060 WARN  Операция завершилась ошибкой: ClosedChannelException
+WRITE: ClosedChannelException | «Ошибка при копировании» | окно открыто, кнопки доступны, папка пуста
+2026-12-13T00:21:35,118 INFO  Файл скопирован
+RETRY: «Файл скопирован» | содержимое совпало побайтово
